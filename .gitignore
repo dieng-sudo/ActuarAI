@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+.env
+.venv/
+venv/
+
+# Modèles entraînés (à héberger sur HuggingFace ou Drive)
+models/
+
+# Outputs générés (reproductibles via le code)
+outputs/
+
+# Données
+*.csv
+*.ods
+*.xlsx
+
+# Documents
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Excel
+*.xlsm
+*.xlsx
+*.ods
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données
+birth_year=*/
+EOF
+
+# Lock alternatif (garde uv.lock si tu veux)
+# uv.lock

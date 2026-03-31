@@ -1,0 +1,16 @@
+[project]
+name = "Mon_Projet_Equili_tech_assu_vie"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "pandas",
+  "numpy",
+  "scikit-learn",
+  "matplotlib",
+  "joblib",
+  "openpyxl>=3.1.5",
+]
+
+
